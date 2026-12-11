@@ -1,9 +1,10 @@
 {
   "name": "dsh-model-menu-masterdetail",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Composer model seat as a master-detail two-column menu: providers on the left, models of the hovered provider on the right, fixed 420x280 with independent wheel scrolling, wrapping labels.",
   "type": "module",
   "license": "MIT",
+  "icon": "./icon.svg",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/whoyummy93/dsh-model-menu-masterdetail.git"
@@ -35,6 +36,18 @@
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
     "./package.json": "./package.json"
-  }
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ]
 }

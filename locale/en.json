@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model Menu (Master-Detail)",
+    "description": "Replaces the composer model picker with a master-detail two-column menu: providers on the left, all models of the hovered provider on the right, fixed 420x280 with independent wheel scrolling and wrapping labels; reasoning effort stays as a footer row."
+  }
+}

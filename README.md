@@ -2,6 +2,8 @@
 
 DeepSeek Harness (dsh) 客户端插件：把聊天输入框的「模型选择」座位替换成**主从双栏菜单**。
 
+插件页显示名：**模型双栏菜单**（English: Model Menu (Master-Detail)），带专属双栏图标。
+
 ![screenshot](docs/screenshot.png)
 
 - 左栏：提供商列表（DeepSeek 账号 / Strata / 智谱 GLM / Command Code / minimax-cn …）
@@ -22,7 +24,7 @@ dsh plugin --profile web add dsh-model-menu-masterdetail
 
 ```sh
 git clone https://github.com/whoyummy93/dsh-model-menu-masterdetail.git "$env:USERPROFILE\.dsh\plugins\dsh-model-menu-masterdetail"
-dsh plugin --profile web add "link:C:/Users/whoyummy/.dsh/plugins/dsh-model-menu-masterdetail"
+dsh plugin --profile web add "link:$env:USERPROFILE\.dsh\plugins\dsh-model-menu-masterdetail"
 ```
 
 重启 dsh web 后生效。npm 包已发布到官方 registry：[dsh-model-menu-masterdetail](https://www.npmjs.com/package/dsh-model-menu-masterdetail)
@@ -48,5 +50,7 @@ builtin 座位不受影响（本插件只是以 priority -1 影子注册同名 s
 | `client.js` | 全部客户端代码（React + primitives，无构建步骤） |
 | `index.js` | host 半边 no-op |
 | `cordis.patch.yml` | bundle patch，注册插件 id |
+| `locale/{zh,en}.json` | 插件页显示名与描述（中文/英文） |
+| `icon.svg` | 插件页图标（固定颜色，不用 `currentColor`） |
 
 MIT License
