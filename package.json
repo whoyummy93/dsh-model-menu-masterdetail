@@ -1,7 +1,7 @@
 {
   "name": "dsh-model-menu-masterdetail",
-  "version": "1.1.0",
-  "description": "Composer model seat as a master-detail two-column menu: providers on the left, models of the hovered provider on the right, fixed 420x280 with independent wheel scrolling, wrapping labels.",
+  "version": "1.2.0",
+  "description": "Composer model seat as a master-detail two-column menu: providers on the left, models of the hovered provider on the right, fixed 412x280 with independent wheel scrolling, wrapping labels, an in-place model filter for long catalogs, and configurable provider source tags on the trigger.",
   "type": "module",
   "license": "MIT",
   "icon": "./icon.svg",
@@ -13,7 +13,8 @@
     "deepseek-harness",
     "dsh-plugin",
     "model-selection",
-    "master-detail"
+    "master-detail",
+    "model-filter"
   ],
   "peerDependencies": {
     "@deepseek-ai/dsh": ">=0.1.7"

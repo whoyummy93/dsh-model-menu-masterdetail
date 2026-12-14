@@ -26,7 +26,7 @@ window.__ModuleLoader__.load({
 		//#endregion
 
 		//#region CSS — same base styles as the builtin seat, plus master-detail layout overrides
-		const css = "._7KE1Ra_root{min-width:0;position:relative}._7KE1Ra_trigger{border-radius:var(--dsw-radius-sm);min-width:0;max-width:min(360px,45cqw);height:28px;color:var(--dsw-alias-label-secondary);cursor:pointer;display:flex;align-items:center;gap:6px;padding:0 8px;border:0;background:transparent;font-size:12px;position:relative}._7KE1Ra_trigger:disabled{cursor:default}._7KE1Ra_trigger:focus-visible{outline:1.5px solid var(--dsw-alias-focus-ring);outline-offset:-1.5px}._7KE1Ra_trigger:not(:disabled):hover{color:var(--dsw-alias-label-secondary-hover)}._7KE1Ra_triggerIcon{color:var(--dsw-alias-menu-icon);flex:none}._7KE1Ra_triggerLabel{color:inherit;font-weight:var(--dsw-font-weight-medium);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}._7KE1Ra_triggerEffort{color:var(--dsw-alias-label-caption);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}._7KE1Ra_chevron{color:var(--dsw-alias-label-caption);flex:none;transition:transform .12s}._7KE1Ra_chevronOpen{transform:rotate(180deg)}._7KE1Ra_menu{z-index:1100;--dsw-elevation-stroke-color:var(--dsw-alias-border-l1);width:max-content;min-width:min(240px,100vw - 32px);max-width:min(420px,100vw - 32px);max-height:min(420px,100vh - 96px);box-shadow:var(--dsw-elevation-menu);border-radius:var(--dsw-radius-md);background:var(--dsw-alias-menu-bg);border:1px solid var(--dsw-elevation-stroke-color);color:var(--dsw-alias-menu-label);overflow:hidden;flex-direction:column;padding:4px;display:flex;position:fixed}._7KE1Ra_twocol{flex-direction:row;display:flex;height:280px;width:412px;min-width:412px;max-height:280px;flex:none;gap:0;padding:0;overflow:hidden;max-height:none}._7KE1Ra_master,._7KE1Ra_detail{display:flex;flex-direction:column;overflow-y:auto;height:100%;max-height:100%}._7KE1Ra_master{width:150px;border-right:1px solid var(--dsw-alias-border-l1);flex:0 0 150px;gap:2px;padding:0 2px 0 0}._7KE1Ra_detail{flex:1 1 0;width:0;min-width:0;gap:2px;padding:0 0 0 2px}._7KE1Ra_twocol ._7KE1Ra_optionCopy{white-space:normal;word-break:break-word;text-align:left}._7KE1Ra_masterActive{background:var(--dsw-alias-interactive-bg-hover)}._7KE1Ra_status,._7KE1Ra_empty{color:var(--dsw-alias-label-tertiary);padding:8px;font-size:12px;line-height:18px}._7KE1Ra_error,._7KE1Ra_warning{border-radius:var(--dsw-radius-sm);background:var(--dsw-alias-danger-bg);color:var(--dsw-alias-danger-label);padding:8px;font-size:12px;line-height:18px;display:flex;gap:8px;align-items:center}._7KE1Ra_warning{background:var(--dsw-alias-warning-bg);color:var(--dsw-alias-warning-label)}._7KE1Ra_retry{border-radius:var(--dsw-radius-sm);border:1px solid currentColor;color:inherit;background:transparent;cursor:pointer;padding:2px 8px;font-size:12px;flex:none}._7KE1Ra_groups{padding:0;gap:2px;display:flex;flex-direction:column;overflow-y:auto;max-height:min(420px,100vh - 96px)}._7KE1Ra_option{border-radius:var(--dsw-radius-sm);min-height:28px;color:var(--dsw-alias-label-secondary);cursor:pointer;display:flex;align-items:center;gap:8px;padding:4px 8px;border:0;background:transparent;font-size:12px;line-height:18px;width:100%;text-align:left}._7KE1Ra_option:focus-visible{outline:1.5px solid var(--dsw-alias-focus-ring);outline-offset:-1.5px}._7KE1Ra_option:not(:disabled):hover{color:var(--dsw-alias-label-secondary-hover);background:var(--dsw-alias-interactive-bg-hover)}._7KE1Ra_option:not(:disabled):hover._7KE1Ra_selected{color:var(--dsw-alias-label-primary-hover)}._7KE1Ra_selected{color:var(--dsw-alias-label-primary)}._7KE1Ra_optionCopy{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1 1 auto;min-width:0}._7KE1Ra_modelName{color:inherit}._7KE1Ra_check{color:var(--dsw-alias-menu-icon);flex:none;display:inline-flex}";
+		const css = "._7KE1Ra_root{min-width:0;position:relative}._7KE1Ra_trigger{border-radius:var(--dsw-radius-sm);min-width:0;max-width:min(360px,45cqw);height:28px;color:var(--dsw-alias-label-secondary);cursor:pointer;display:flex;align-items:center;gap:6px;padding:0 8px;border:0;background:transparent;font-size:12px;position:relative}._7KE1Ra_trigger:disabled{cursor:default}._7KE1Ra_trigger:focus-visible{outline:1.5px solid var(--dsw-alias-focus-ring);outline-offset:-1.5px}._7KE1Ra_trigger:not(:disabled):hover{color:var(--dsw-alias-label-secondary-hover)}._7KE1Ra_triggerIcon{color:var(--dsw-alias-menu-icon);flex:none}._7KE1Ra_triggerLabel{color:inherit;font-weight:var(--dsw-font-weight-medium);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}._7KE1Ra_triggerEffort{color:var(--dsw-alias-label-caption);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}._7KE1Ra_chevron{color:var(--dsw-alias-label-caption);flex:none;transition:transform .12s}._7KE1Ra_chevronOpen{transform:rotate(180deg)}._7KE1Ra_menu{z-index:1100;--dsw-elevation-stroke-color:var(--dsw-alias-border-l1);width:max-content;min-width:min(240px,100vw - 32px);max-width:min(420px,100vw - 32px);max-height:min(420px,100vh - 96px);box-shadow:var(--dsw-elevation-menu);border-radius:var(--dsw-radius-md);background:var(--dsw-alias-menu-bg);border:1px solid var(--dsw-elevation-stroke-color);color:var(--dsw-alias-menu-label);overflow:hidden;flex-direction:column;padding:4px;display:flex;position:fixed}._7KE1Ra_twocol{flex-direction:row;display:flex;height:280px;width:412px;min-width:412px;max-height:280px;flex:none;gap:0;padding:0;overflow:hidden;max-height:none}._7KE1Ra_master,._7KE1Ra_detail{display:flex;flex-direction:column;overflow-y:auto;height:100%;max-height:100%}._7KE1Ra_master{width:150px;border-right:1px solid var(--dsw-alias-border-l1);flex:0 0 150px;gap:2px;padding:0 2px 0 0}._7KE1Ra_detail{flex:1 1 0;width:0;min-width:0;gap:2px;padding:0 0 0 2px}._7KE1Ra_twocol ._7KE1Ra_optionCopy{white-space:normal;word-break:break-word;text-align:left}._7KE1Ra_masterActive{background:var(--dsw-alias-interactive-bg-hover)}._7KE1Ra_search{flex:none;margin:2px 2px 4px;height:26px;min-width:0;border-radius:var(--dsw-radius-sm);border:1px solid var(--dsw-alias-border-l1);background:var(--dsw-alias-menu-bg);color:var(--dsw-alias-label-primary);font-size:12px;padding:0 8px}._7KE1Ra_search:focus-visible{outline:1.5px solid var(--dsw-alias-focus-ring);outline-offset:-1.5px}._7KE1Ra_search::placeholder{color:var(--dsw-alias-label-tertiary)}._7KE1Ra_status,._7KE1Ra_empty{color:var(--dsw-alias-label-tertiary);padding:8px;font-size:12px;line-height:18px}._7KE1Ra_error,._7KE1Ra_warning{border-radius:var(--dsw-radius-sm);background:var(--dsw-alias-danger-bg);color:var(--dsw-alias-danger-label);padding:8px;font-size:12px;line-height:18px;display:flex;gap:8px;align-items:center}._7KE1Ra_warning{background:var(--dsw-alias-warning-bg);color:var(--dsw-alias-warning-label)}._7KE1Ra_retry{border-radius:var(--dsw-radius-sm);border:1px solid currentColor;color:inherit;background:transparent;cursor:pointer;padding:2px 8px;font-size:12px;flex:none}._7KE1Ra_groups{padding:0;gap:2px;display:flex;flex-direction:column;overflow-y:auto;max-height:min(420px,100vh - 96px)}._7KE1Ra_option{border-radius:var(--dsw-radius-sm);min-height:28px;color:var(--dsw-alias-label-secondary);cursor:pointer;display:flex;align-items:center;gap:8px;padding:4px 8px;border:0;background:transparent;font-size:12px;line-height:18px;width:100%;text-align:left}._7KE1Ra_option:focus-visible{outline:1.5px solid var(--dsw-alias-focus-ring);outline-offset:-1.5px}._7KE1Ra_option:not(:disabled):hover{color:var(--dsw-alias-label-secondary-hover);background:var(--dsw-alias-interactive-bg-hover)}._7KE1Ra_option:not(:disabled):hover._7KE1Ra_selected{color:var(--dsw-alias-label-primary-hover)}._7KE1Ra_selected{color:var(--dsw-alias-label-primary)}._7KE1Ra_optionCopy{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1 1 auto;min-width:0}._7KE1Ra_modelName{color:inherit}._7KE1Ra_check{color:var(--dsw-alias-menu-icon);flex:none;display:inline-flex}";
 		const tagId = "dsh-model-menu-masterdetail/ModelSelect.module.css";
 		if (typeof document !== "undefined" && document.querySelector("style[data-plugin-css=" + JSON.stringify(tagId) + "]") === null) {
 			const tag = document.createElement("style");
@@ -59,6 +59,7 @@ window.__ModuleLoader__.load({
 			"retry": "_7KE1Ra_retry",
 			"root": "_7KE1Ra_root",
 			"selected": "_7KE1Ra_selected",
+			"search": "_7KE1Ra_search",
 			"status": "_7KE1Ra_status",
 			"trigger": "_7KE1Ra_trigger",
 			"triggerEffort": "_7KE1Ra_triggerEffort",
@@ -82,7 +83,10 @@ window.__ModuleLoader__.load({
 			"action.reload": "重新加载",
 			"warning.groupLoad": "{name} 加载失败：{message}",
 			"empty.models": "没有可用的模型。",
-			"empty.efforts": "当前模型未提供推理等级。"
+			"empty.efforts": "当前模型未提供推理等级。",
+			"search.placeholder": "筛选模型…",
+			"search.empty": "没有匹配的模型。",
+			"search.clear": "清除筛选"
 		};
 		const enDict = {
 			"provider.account": "DeepSeek Account",
@@ -97,7 +101,10 @@ window.__ModuleLoader__.load({
 			"action.reload": "Reload",
 			"warning.groupLoad": "{name} failed to load: {message}",
 			"empty.models": "No models available.",
-			"empty.efforts": "This model provides no reasoning effort levels."
+			"empty.efforts": "This model provides no reasoning effort levels.",
+			"search.placeholder": "Filter models…",
+			"search.empty": "No matching models.",
+			"search.clear": "Clear filter"
 		};
 		const interpolator = (text, values) => text.replace(/\{(\w+)\}/g, (m, key) => key in values ? String(values[key]) : m);
 		const makeT = () => {
@@ -116,6 +123,19 @@ window.__ModuleLoader__.load({
 			top: 0
 		};
 
+		//#region provider tag — 选中后给模型名补一个来源后缀，用来区分同名的官方/反代模型
+		/**
+		* provider id → 显示后缀。只影响 composer 上的模型显示（含 title / aria-label），
+		* 不改动菜单列表、也不改任何 provider 配置；想再加后缀往表里加一行即可。
+		*/
+		const PROVIDER_TAGS = {
+			wbproxy: "（wb）"
+		};
+		/** @param providerId - 当前选中的 provider id */
+		function providerTag(providerId) {
+			return providerId !== void 0 && Object.hasOwn(PROVIDER_TAGS, providerId) ? PROVIDER_TAGS[providerId] : "";
+		}
+		//#endregion
 		//#region ModelSelect — master-detail port of the builtin composer model seat
 		function ModelSelect({ locked, available, directory, load, select }) {
 			const t = makeT();
@@ -123,6 +143,7 @@ window.__ModuleLoader__.load({
 			const [open, setOpen] = (0, react.useState)(false);
 			const [pane, setPane] = (0, react.useState)("root");
 			const [activeProvider, setActiveProvider] = (0, react.useState)(null);
+			const [query, setQuery] = (0, react.useState)("");
 			const lastActionRef = (0, react.useRef)("load");
 			const [toast, setToast] = (0, react.useState)(null);
 			const toastSeq = (0, react.useRef)(0);
@@ -220,6 +241,7 @@ window.__ModuleLoader__.load({
 			if (!available) return null;
 			const show = () => {
 				triggerRef.current?.focus();
+				setQuery("");
 				if (state.current === null) paneFocus.current = "drill";
 				setPane("model");
 				setOpen(true);
@@ -229,6 +251,7 @@ window.__ModuleLoader__.load({
 				setOpen(false);
 				setPane("root");
 				setActiveProvider(null);
+				setQuery("");
 				if (restoreFocus) queueMicrotask(() => {
 					triggerRef.current?.focus();
 				});
@@ -321,12 +344,23 @@ window.__ModuleLoader__.load({
 				});
 			};
 			const waiting = state.current === null && state.status === "loading";
-			const modelLabel = waiting ? t("trigger.loading") : currentChoice?.model.name ?? (state.current === null ? t("trigger.fallback") : `${state.current.provider}/${state.current.model}`);
+			// 选中的模型名 + 来源后缀（如 wbproxy → “（wb）”），仅在有选中模型时追加
+			const baseLabel = currentChoice?.model.name ?? (state.current === null ? t("trigger.fallback") : `${state.current.provider}/${state.current.model}`);
+			const modelLabel = waiting ? t("trigger.loading") : state.current === null ? baseLabel : `${baseLabel}${providerTag(state.current.provider)}`;
 			const triggerLabel = effortLabel === void 0 ? modelLabel : `${modelLabel} · ${effortLabel}`;
 			const triggerAria = waiting ? t("trigger.loading") : state.current === null ? t("trigger.fallback") : `${modelLabel}`;
 			const currentGroup = state.current === null ? null : groups.find((group) => group.id === state.current.provider) ?? null;
 			const effectiveGroupId = activeProvider ?? currentGroup?.id ?? groups[0]?.id ?? null;
 			const activeGroup = groups.find((group) => group.id === effectiveGroupId) ?? null;
+			/** 右栏是否显示筛选框：模型太多时（> 6）才出现，短列表保持一次点击直达。 */
+			const showSearch = activeGroup !== null && activeGroup.models.length > 6;
+			/** 右栏当前列出的模型：有筛选词时按 name / id / description 做大小写无关的子串匹配。 */
+			const detailModels = (0, react.useMemo)(() => {
+				if (activeGroup === null) return [];
+				const needle = query.trim().toLowerCase();
+				if (needle === "") return activeGroup.models;
+				return activeGroup.models.filter((model) => `${model.name} ${model.id} ${model.description ?? ""}`.toLowerCase().includes(needle));
+			}, [activeGroup, query]);
 			itemRefs.current = [];
 			let itemIndex = 0;
 			const itemRef = () => {
@@ -465,10 +499,17 @@ window.__ModuleLoader__.load({
 							role: "menuitem",
 							className: clsx(C.option, isActive && C.selected, groupSelected && C.masterActive),
 							disabled: busy,
-							onMouseEnter: () => setActiveProvider(group.id),
-							onFocus: () => setActiveProvider(group.id),
+							onMouseEnter: () => {
+								setActiveProvider(group.id);
+								setQuery("");
+							},
+							onFocus: () => {
+								setActiveProvider(group.id);
+								setQuery("");
+							},
 							onClick: () => {
 								setActiveProvider(group.id);
+								setQuery("");
 								if (group.models.length === 1) choose({
 									provider: group.id,
 									model: group.models[0].id
@@ -494,10 +535,28 @@ window.__ModuleLoader__.load({
 			}),
 			(0, react_jsx_runtime.jsx)("div", {
 				className: C.detail,
-				children: activeGroup === null ? (0, react_jsx_runtime.jsx)("div", {
+				children: [showSearch && (0, react_jsx_runtime.jsx)("input", {
+					type: "text",
+					role: "searchbox",
+					className: C.search,
+					"aria-label": t("search.placeholder"),
+					placeholder: t("search.placeholder"),
+					value: query,
+					disabled: busy,
+					onChange: (event) => {
+						setQuery(event.target.value);
+					},
+					onKeyDown: (event) => {
+						// 方向键留给输入框（移动光标），其余按键照常冒泡给菜单的快捷键处理
+						if (event.key === "ArrowUp" || event.key === "ArrowDown") event.stopPropagation();
+					}
+				}), activeGroup === null ? (0, react_jsx_runtime.jsx)("div", {
 					className: C.empty,
 					children: t("empty.models")
-				}) : activeGroup.models.map((model) => {
+				}) : detailModels.length === 0 ? (0, react_jsx_runtime.jsx)("div", {
+					className: C.empty,
+					children: t("search.empty")
+				}) : detailModels.map((model) => {
 					const selected = state.current?.provider === activeGroup.id && state.current.model === model.id;
 					return (0, react_jsx_runtime.jsxs)("button", {
 						type: "button",
@@ -523,7 +582,7 @@ window.__ModuleLoader__.load({
 							children: pending?.provider === activeGroup.id && pending.model === model.id ? (0, react_jsx_runtime.jsx)(_deepseek_ai_dsh_client_ui_primitives.StateDot, { state: "ongoing" }) : selected ? (0, react_jsx_runtime.jsx)(_deepseek_ai_dsh_client_ui_primitives.IconCheckOutlineRegular, {}) : null
 						})]
 					}, model.id);
-				})
+				})]
 			})
 		]
 	})
@@ -599,7 +658,6 @@ window.__ModuleLoader__.load({
 				const models = scope.modelDirectories;
 				const sessions = scope.sessions;
 				const slots = scope.slots;
-				console.log("[mds] scoped ok; keys=", Object.keys(scope), "hasRemote=", typeof scope.remote);
 				scope.effect(() => slots.inject("conversation.input.model", () => slots.register({
 					name: "conversation.input.model",
 					priority: -1,
@@ -607,7 +665,6 @@ window.__ModuleLoader__.load({
 						let directory;
 						try {
 							directory = models.directoryFor(sessionId);
-							console.log("[mds] directoryFor ok", String(sessionId));
 						} catch (err) {
 							console.error("[mds] directoryFor failed:", err && err.message);
 							throw err;
